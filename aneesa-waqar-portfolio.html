@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aneesa Waqar | Amazon Analyst &amp; E-Commerce Specialist</title>
+  <meta name="description" content="Aneesa Waqar is an Amazon FBA Analyst, E-Commerce Strategist, and Computer Science professional based in Lahore, Pakistan. Expert in Amazon Seller Central, PPC Campaigns, SEO Listings and Brand Management." />
+  <meta name="keywords" content="Aneesa Waqar, Amazon Analyst, E-Commerce Specialist, Amazon FBA, Amazon PPC, SEO Optimization, Lahore Pakistan, Brand Registry, Wholesale Account Management" />
+  <meta name="author" content="Aneesa Waqar" />
+  <meta property="og:title" content="Aneesa Waqar | Amazon Analyst and E-Commerce Specialist" />
+  <meta property="og:description" content="Expert in Amazon Seller Central, PPC Campaigns, SEO Listings, Brand Registry and E-Commerce Growth." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://aneesawaqar.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:       #080b10;
+      --bg2:      #0d1117;
+      --bg3:      #111720;
+      --surface:  #141b26;
+      --border:   #1e2d42;
+      --cyan:     #00e5ff;
+      --cyan-dim: #00b8cc;
+      --violet:   #a78bfa;
+      --green:    #10d9a0;
+      --orange:   #ff8c42;
+      --text:     #e2e8f0;
+      --muted:    #64748b;
+      --dim:      #334155;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+      cursor: none;
+    }
+
+    /* ── CUSTOM CURSOR: crosshair style ── */
+    #cur-dot {
+      position: fixed;
+      width: 6px; height: 6px;
+      background: var(--cyan);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      box-shadow: 0 0 8px var(--cyan), 0 0 20px var(--cyan);
+      transition: width .15s, height .15s;
+    }
+    #cur-cross {
+      position: fixed;
+      width: 32px; height: 32px;
+      pointer-events: none;
+      z-index: 9998;
+      transform: translate(-50%, -50%);
+    }
+    #cur-cross::before,
+    #cur-cross::after {
+      content: '';
+      position: absolute;
+      background: var(--cyan);
+      opacity: .6;
+    }
+    #cur-cross::before { width: 1px; height: 100%; left: 50%; top: 0; }
+    #cur-cross::after  { width: 100%; height: 1px; top: 50%; left: 0; }
+    #cur-ring {
+      position: fixed;
+      width: 38px; height: 38px;
+      border: 1px solid rgba(0,229,255,.35);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9997;
+      transform: translate(-50%, -50%);
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 200;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1.2rem 4rem;
+      background: rgba(8,11,16,.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      color: var(--cyan);
+      text-decoration: none;
+    }
+    .nav-links { display: flex; gap: 2.4rem; list-style: none; }
+    .nav-links a {
+      font-family: 'Space Mono', monospace;
+      font-size: .68rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--cyan); }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      padding-top: 70px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* SVG circuit-board background */
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      opacity: .07;
+    }
+
+    /* Animated gradient orbs */
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .orb1 { width: 500px; height: 500px; background: rgba(0,229,255,.18); top: -100px; right: 0; animation: drift1 12s ease-in-out infinite alternate; }
+    .orb2 { width: 400px; height: 400px; background: rgba(167,139,250,.14); bottom: 0; left: 10%; animation: drift2 14s ease-in-out infinite alternate; }
+    @keyframes drift1 { from { transform: translate(0,0); } to { transform: translate(-60px, 80px); } }
+    @keyframes drift2 { from { transform: translate(0,0); } to { transform: translate(60px,-60px); } }
+
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 6rem 3.5rem 6rem 5rem;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-eyebrow {
+      font-family: 'Space Mono', monospace;
+      font-size: .68rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 1.4rem;
+      display: flex; align-items: center; gap: .7rem;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 28px; height: 1px;
+      background: var(--cyan);
+    }
+    .hero-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3.4rem, 5.5vw, 5.8rem);
+      font-weight: 600;
+      line-height: 1.05;
+      color: #fff;
+      margin-bottom: 1.6rem;
+      letter-spacing: .04em;
+    }
+    .hero-name span { color: var(--cyan); }
+    .hero-tagline {
+      font-family: 'Space Mono', monospace;
+      font-size: .85rem;
+      color: var(--muted);
+      line-height: 1.75;
+      max-width: 44ch;
+      margin-bottom: 2.6rem;
+      padding-left: 1.2rem;
+      border-left: 2px solid var(--violet);
+    }
+    .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn-primary {
+      display: inline-block;
+      padding: .75rem 1.8rem;
+      background: var(--cyan);
+      color: var(--bg);
+      font-family: 'Space Mono', monospace;
+      font-size: .7rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      font-weight: 700;
+      transition: background .2s, transform .15s, box-shadow .2s;
+    }
+    .btn-primary:hover { background: #fff; transform: translateY(-2px); box-shadow: 0 0 24px rgba(0,229,255,.4); }
+    .btn-ghost {
+      display: inline-block;
+      padding: .75rem 1.8rem;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: 'Space Mono', monospace;
+      font-size: .7rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: border-color .2s, color .2s, transform .15s;
+    }
+    .btn-ghost:hover { border-color: var(--cyan); color: var(--cyan); transform: translateY(-2px); }
+
+    .hero-right {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem;
+    }
+    .hero-stat-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: var(--border);
+      width: 100%;
+      max-width: 420px;
+    }
+    .stat-cell {
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 2.5rem 2rem;
+      position: relative;
+      overflow: hidden;
+      transition: background .2s;
+    }
+    .stat-cell:hover { background: var(--bg3); }
+    .stat-cell::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 2px; height: 100%;
+      background: var(--cyan);
+      opacity: 0;
+      transition: opacity .2s;
+    }
+    .stat-cell:hover::after { opacity: 1; }
+    .stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.4rem;
+      font-weight: 700;
+      color: var(--cyan);
+      line-height: 1;
+    }
+    .stat-label {
+      font-family: 'Space Mono', monospace;
+      font-size: .62rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: .5rem;
+    }
+
+    /* ── MARQUEE ── */
+    .marquee-wrap {
+      background: var(--surface);
+      overflow: hidden;
+      padding: .65rem 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .marquee-track {
+      display: flex;
+      animation: marquee 26s linear infinite;
+      width: max-content;
+    }
+    .marquee-item {
+      font-family: 'Space Mono', monospace;
+      font-size: .65rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding: 0 2rem;
+      white-space: nowrap;
+    }
+    .marquee-item.lit { color: var(--cyan); }
+    .marquee-sep { color: var(--dim); padding: 0 .4rem; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* ── SECTION BASE ── */
+    section { position: relative; }
+    .section-inner { padding: 7rem 5rem; }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      margin-bottom: 4rem;
+    }
+    .section-num {
+      font-family: 'Space Mono', monospace;
+      font-size: .65rem;
+      color: var(--cyan);
+      letter-spacing: .1em;
+    }
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: .04em;
+    }
+    .section-rule {
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* ── ABOUT ── */
+    #about {
+      background: var(--bg2);
+      border-top: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+    /* hexagonal grid background for about */
+    #about::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50V18L28 2l28 16v32L28 66zm0-10l20-11.5V23L28 11.5 8 23v21.5L28 56z' fill='none' stroke='%231e2d42' stroke-width='1'/%3E%3C/svg%3E");
+      opacity: .5;
+      pointer-events: none;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 5rem;
+      align-items: start;
+      position: relative;
+      z-index: 1;
+    }
+    .about-text p {
+      font-size: .97rem;
+      line-height: 1.9;
+      color: #94a3b8;
+      margin-bottom: 1.4rem;
+    }
+    .about-text p strong { color: var(--cyan); font-weight: 500; }
+    .about-sidebar {}
+    .sidebar-block {
+      border-top: 1px solid var(--border);
+      padding-top: 1.2rem;
+      margin-bottom: 1.8rem;
+    }
+    .sidebar-block-label {
+      font-family: 'Space Mono', monospace;
+      font-size: .6rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: .6rem;
+    }
+    .sidebar-block-val {
+      font-size: .92rem;
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .sidebar-block-val a { color: var(--violet); text-decoration: none; }
+    .sidebar-block-val a:hover { text-decoration: underline; }
+
+    /* ── EXPERIENCE ── */
+    #experience {
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+    /* Dot-grid background */
+    #experience::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle, var(--border) 1px, transparent 1px);
+      background-size: 28px 28px;
+      opacity: .5;
+      pointer-events: none;
+    }
+
+    .exp-cards { display: flex; flex-direction: column; gap: 2.5rem; position: relative; z-index: 1; }
+
+    .exp-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--cyan);
+      padding: 2.5rem;
+      position: relative;
+      overflow: hidden;
+      transition: border-color .25s, box-shadow .25s;
+    }
+    .exp-card:hover {
+      border-color: var(--cyan);
+      box-shadow: 0 0 40px rgba(0,229,255,.06);
+    }
+    .exp-card.secondary { border-top-color: var(--violet); }
+    .exp-card.secondary:hover { border-color: var(--violet); box-shadow: 0 0 40px rgba(167,139,250,.06); }
+
+    /* large faint role watermark */
+    .exp-card::after {
+      content: attr(data-watermark);
+      position: absolute;
+      bottom: -1.5rem;
+      right: -1rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 6rem;
+      font-weight: 800;
+      color: rgba(255,255,255,.025);
+      pointer-events: none;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .exp-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 1.8rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .exp-company-line {
+      display: flex; align-items: center; gap: .7rem;
+      margin-bottom: .4rem;
+    }
+    .exp-company-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 8px var(--cyan);
+      flex-shrink: 0;
+    }
+    .exp-card.secondary .exp-company-dot { background: var(--violet); box-shadow: 0 0 8px var(--violet); }
+    .exp-company {
+      font-family: 'Space Mono', monospace;
+      font-size: .72rem;
+      letter-spacing: .08em;
+      color: var(--cyan);
+      text-transform: uppercase;
+    }
+    .exp-card.secondary .exp-company { color: var(--violet); }
+    .exp-role {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: .2rem;
+      letter-spacing: .02em;
+    }
+    .exp-meta-right { display: flex; flex-direction: column; align-items: flex-end; gap: .4rem; }
+    .exp-badge-date {
+      font-family: 'Space Mono', monospace;
+      font-size: .65rem;
+      letter-spacing: .08em;
+      padding: .3rem .8rem;
+      background: rgba(0,229,255,.1);
+      border: 1px solid rgba(0,229,255,.2);
+      color: var(--cyan);
+      white-space: nowrap;
+    }
+    .exp-card.secondary .exp-badge-date {
+      background: rgba(167,139,250,.1);
+      border-color: rgba(167,139,250,.2);
+      color: var(--violet);
+    }
+    .exp-badge-remote {
+      font-family: 'Space Mono', monospace;
+      font-size: .6rem;
+      letter-spacing: .08em;
+      padding: .2rem .7rem;
+      background: rgba(16,217,160,.1);
+      border: 1px solid rgba(16,217,160,.25);
+      color: var(--green);
+    }
+
+    /* Responsibility cards inside exp */
+    .resp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .resp-card {
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      padding: 1.1rem 1.2rem;
+      display: flex;
+      gap: .9rem;
+      align-items: flex-start;
+      transition: border-color .2s, background .2s;
+    }
+    .resp-card:hover { border-color: var(--dim); background: var(--bg3); }
+    .resp-icon {
+      font-size: 1.25rem;
+      flex-shrink: 0;
+      margin-top: .05rem;
+      line-height: 1;
+    }
+    .resp-text {
+      font-size: .83rem;
+      line-height: 1.65;
+      color: #94a3b8;
+    }
+    .resp-text strong { color: var(--text); font-weight: 500; }
+
+    /* Tool chips row */
+    .tools-section { margin-top: 1.2rem; }
+    .tools-label {
+      font-family: 'Space Mono', monospace;
+      font-size: .6rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: .7rem;
+      display: flex; align-items: center; gap: .6rem;
+    }
+    .tools-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+    .tools-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .tool-chip {
+      font-family: 'Space Mono', monospace;
+      font-size: .62rem;
+      padding: .28rem .75rem;
+      background: var(--bg);
+      border: 1px solid var(--dim);
+      color: var(--muted);
+      letter-spacing: .04em;
+      transition: border-color .2s, color .2s;
+    }
+    .tool-chip:hover { border-color: var(--cyan); color: var(--cyan); }
+    .tool-chip.primary { border-color: rgba(0,229,255,.3); color: var(--cyan); background: rgba(0,229,255,.05); }
+    .tool-chip.soft { border-color: rgba(167,139,250,.3); color: var(--violet); background: rgba(167,139,250,.05); }
+
+    /* ── SKILLS ── */
+    #skills {
+      background: var(--bg2);
+      border-top: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+    #skills::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 79px,
+        var(--border) 79px,
+        var(--border) 80px
+      ), repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 79px,
+        var(--border) 79px,
+        var(--border) 80px
+      );
+      opacity: .3;
+      pointer-events: none;
+    }
+    .skills-masonry {
+      columns: 3;
+      column-gap: 2rem;
+      position: relative;
+      z-index: 1;
+    }
+    .skill-category {
+      break-inside: avoid;
+      margin-bottom: 2.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1.5rem;
+    }
+    .skill-cat-label {
+      font-family: 'Space Mono', monospace;
+      font-size: .62rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 1rem;
+      display: flex; align-items: center; gap: .6rem;
+    }
+    .skill-cat-label::before { content: ''; display: inline-block; width: 16px; height: 1px; background: var(--cyan); }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: .45rem; }
+    .skill-tag {
+      font-family: 'Space Mono', monospace;
+      font-size: .62rem;
+      letter-spacing: .04em;
+      padding: .28rem .7rem;
+      border: 1px solid var(--dim);
+      color: var(--muted);
+      transition: border-color .2s, color .2s;
+      cursor: default;
+    }
+    .skill-tag:hover { border-color: var(--cyan); color: var(--text); }
+    .skill-tag.hl { border-color: rgba(0,229,255,.4); color: var(--cyan); background: rgba(0,229,255,.06); }
+    .skill-tag.hl2 { border-color: rgba(167,139,250,.4); color: var(--violet); background: rgba(167,139,250,.06); }
+    .skill-tag.hl3 { border-color: rgba(16,217,160,.4); color: var(--green); background: rgba(16,217,160,.06); }
+
+    /* ── EDUCATION ── */
+    #education {
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+    #education::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 20px,
+        rgba(30,45,66,.3) 20px,
+        rgba(30,45,66,.3) 21px
+      );
+      pointer-events: none;
+    }
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      position: relative;
+      z-index: 1;
+    }
+    .edu-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 2rem;
+      position: relative;
+      overflow: hidden;
+      transition: border-color .2s;
+    }
+    .edu-card:hover { border-color: var(--dim); }
+    .edu-card::before {
+      content: attr(data-short);
+      position: absolute;
+      bottom: -1rem;
+      right: -.5rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 5.5rem;
+      font-weight: 800;
+      color: rgba(255,255,255,.03);
+      pointer-events: none;
+      line-height: 1;
+    }
+    .edu-year {
+      font-family: 'Space Mono', monospace;
+      font-size: .62rem;
+      letter-spacing: .1em;
+      color: var(--cyan);
+      margin-bottom: .6rem;
+    }
+    .edu-degree {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: .4rem;
+      line-height: 1.3;
+      letter-spacing: .02em;
+    }
+    .edu-institution {
+      font-family: 'Space Mono', monospace;
+      font-size: .68rem;
+      color: var(--muted);
+    }
+    .edu-detail {
+      font-family: 'Space Mono', monospace;
+      font-size: .65rem;
+      color: var(--green);
+      margin-top: .5rem;
+    }
+
+    /* ── ACHIEVEMENTS ── */
+    #achievements {
+      background: var(--bg2);
+      border-top: 1px solid var(--border);
+    }
+    .ach-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .ach-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .ach-item:hover { border-color: var(--orange); box-shadow: 0 0 30px rgba(255,140,66,.05); }
+    .ach-icon-wrap {
+      width: 52px; height: 52px;
+      background: rgba(255,140,66,.1);
+      border: 1px solid rgba(255,140,66,.2);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem;
+    }
+    .ach-item h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #fff;
+      line-height: 1.35;
+      letter-spacing: .02em;
+    }
+    .ach-item p {
+      font-size: .83rem;
+      line-height: 1.7;
+      color: #64748b;
+    }
+
+    /* ── CONTACT ── */
+    #contact {
+      background: var(--bg);
+      border-top: 2px solid var(--cyan);
+      position: relative;
+      overflow: hidden;
+    }
+    #contact::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(0,229,255,.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      position: relative;
+      z-index: 1;
+    }
+    .contact-block {
+      background: var(--bg2);
+      padding: 2.2rem 2rem;
+      transition: background .2s;
+    }
+    .contact-block:hover { background: var(--surface); }
+    .contact-block-icon { font-size: 1.5rem; margin-bottom: .9rem; }
+    .contact-block-label {
+      font-family: 'Space Mono', monospace;
+      font-size: .6rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: .5rem;
+    }
+    .contact-block-val {
+      font-size: .9rem;
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .contact-block-val a { color: var(--text); text-decoration: none; transition: color .2s; }
+    .contact-block-val a:hover { color: var(--cyan); }
+
+    .footer-bar {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    .footer-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: .06em;
+    }
+    .footer-mono {
+      font-family: 'Space Mono', monospace;
+      font-size: .62rem;
+      letter-spacing: .1em;
+      color: var(--dim);
+      text-transform: uppercase;
+    }
+
+    /* ── REVEAL ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .65s cubic-bezier(.25,.46,.45,.94), transform .65s cubic-bezier(.25,.46,.45,.94);
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      nav { padding: 1.1rem 1.5rem; }
+      .nav-links { display: none; }
+      .hero { grid-template-columns: 1fr; }
+      .hero-left { padding: 6rem 1.5rem 3rem; }
+      .hero-right { padding: 2rem 1.5rem; }
+      .section-inner { padding: 4rem 1.5rem; }
+      .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .resp-grid { grid-template-columns: 1fr; }
+      .skills-masonry { columns: 1; }
+      .edu-grid { grid-template-columns: 1fr; }
+      .ach-list { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-bar { flex-direction: column; gap: 1rem; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- cursors -->
+  <div id="cur-dot"></div>
+  <div id="cur-cross"></div>
+  <div id="cur-ring"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">AW</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <!-- SVG circuit board bg -->
+    <svg class="hero-bg" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+      <defs>
+        <pattern id="circuit" x="0" y="0" width="120" height="120" patternUnits="userSpaceOnUse">
+          <path d="M10 10 H50 V50 H90 V10" fill="none" stroke="#00e5ff" stroke-width="0.8"/>
+          <circle cx="10" cy="10" r="3" fill="#00e5ff"/>
+          <circle cx="50" cy="50" r="3" fill="#00e5ff"/>
+          <circle cx="90" cy="10" r="3" fill="#00e5ff"/>
+          <path d="M10 70 H70 V110" fill="none" stroke="#a78bfa" stroke-width="0.8"/>
+          <circle cx="10" cy="70" r="2.5" fill="#a78bfa"/>
+          <circle cx="70" cy="110" r="2.5" fill="#a78bfa"/>
+          <path d="M90 60 V100 H30" fill="none" stroke="#10d9a0" stroke-width="0.5"/>
+          <circle cx="90" cy="60" r="2" fill="#10d9a0"/>
+          <rect x="8" y="8" width="4" height="4" fill="none" stroke="#00e5ff" stroke-width=".5"/>
+          <rect x="88" y="8" width="4" height="4" fill="none" stroke="#00e5ff" stroke-width=".5"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#circuit)"/>
+    </svg>
+
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+
+    <div class="hero-left">
+      <p class="hero-eyebrow">Amazon Analyst · E-Commerce Strategist · CS Professional</p>
+      <h1 class="hero-name">Aneesa<br><span>Waqar</span></h1>
+      <p class="hero-tagline">
+        IT and Computer Science professional excelling at Amazon marketplace operations, SEO-optimised listings, brand growth strategies, and data-driven e-commerce scaling.
+      </p>
+      <div class="hero-cta">
+        <a href="#experience" class="btn-primary">View Experience</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-stat-grid">
+        <div class="stat-cell">
+          <div class="stat-num">3+</div>
+          <div class="stat-label">Years in E-Commerce</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num">MS</div>
+          <div class="stat-label">Computer Science</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num">15+</div>
+          <div class="stat-label">Core Competencies</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num">A+</div>
+          <div class="stat-label">Content Standards</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span class="marquee-item lit">Amazon FBA</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item">PPC Campaigns</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item lit">SEO Optimisation</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item">Brand Registry</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item">Inventory Forecasting</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item lit">Keepa · Helium 10</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item">Wholesale Accounts</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item">Competitor Analysis</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item lit">Shopify</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item">Pricing Strategy</span><span class="marquee-sep">◆</span>
+      <!-- duplicate -->
+      <span class="marquee-item lit">Amazon FBA</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item">PPC Campaigns</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item lit">SEO Optimisation</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item">Brand Registry</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item">Inventory Forecasting</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item lit">Keepa · Helium 10</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item">Wholesale Accounts</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item">Competitor Analysis</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item lit">Shopify</span><span class="marquee-sep">◆</span>
+      <span class="marquee-item">Pricing Strategy</span><span class="marquee-sep">◆</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-num">01</span>
+        <h2 class="section-title">About</h2>
+        <div class="section-rule"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>With a strong foundation in IT and Computer Science, I bring a rare combination of <strong>technical rigour</strong> and <strong>marketplace expertise</strong> to every project. My work sits at the intersection of data, strategy, and e-commerce execution, turning complex problems into measurable growth.</p>
+          <p>Currently pursuing an <strong>MS in Computer Science</strong> (Software Engineering) at Virtual University of Pakistan while serving as a remote Amazon Analyst at Cerberus Outsourcing, I manage end-to-end Amazon operations including Seller Central, Brand Registry, PPC campaigns, and inventory planning for global brands.</p>
+          <p>I am fluent across the full Amazon ecosystem, from <strong>A+ Content creation</strong> and keyword-optimised listings to buy-box strategies and shipment planning, and equally comfortable in Shopify store management, CRM tools, and profitability analysis.</p>
+        </div>
+        <div class="about-sidebar reveal">
+          <div class="sidebar-block">
+            <div class="sidebar-block-label">Current Role</div>
+            <div class="sidebar-block-val">Amazon Analyst (Remote)<br>Cerberus Outsourcing</div>
+          </div>
+          <div class="sidebar-block">
+            <div class="sidebar-block-label">Location</div>
+            <div class="sidebar-block-val">Shad Bagh Lahore, Pakistan</div>
+          </div>
+          <div class="sidebar-block">
+            <div class="sidebar-block-label">Education</div>
+            <div class="sidebar-block-val">MS Computer Science<br>Virtual University of Pakistan</div>
+          </div>
+          <div class="sidebar-block">
+            <div class="sidebar-block-label">LinkedIn</div>
+            <div class="sidebar-block-val"><a href="https://linkedin.com/in/aneesa-waqar-74924234b" target="_blank" rel="noopener">linkedin.com/in/aneesa-waqar-74924234b</a></div>
+          </div>
+          <div class="sidebar-block">
+            <div class="sidebar-block-label">Availability</div>
+            <div class="sidebar-block-val">Open to Remote and Freelance Opportunities</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Experience</h2>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="exp-cards">
+
+        <!-- ROLE 1 -->
+        <div class="exp-card reveal" data-watermark="AMAZON">
+          <div class="exp-card-header">
+            <div>
+              <div class="exp-company-line">
+                <div class="exp-company-dot"></div>
+                <span class="exp-company">Cerberus Outsourcing · Software Company · Lahore</span>
+              </div>
+              <div class="exp-role">Amazon Analyst</div>
+            </div>
+            <div class="exp-meta-right">
+              <span class="exp-badge-date">Sep 2025 · Present</span>
+              <span class="exp-badge-remote">Remote</span>
+            </div>
+          </div>
+
+          <div class="resp-grid">
+            <div class="resp-card">
+              <div class="resp-icon">🏪</div>
+              <div class="resp-text"><strong>Seller Central Management</strong> — Overseeing listings, Brand Registry, inventory, repricing and Buy Box optimisation across multiple brand accounts.</div>
+            </div>
+            <div class="resp-card">
+              <div class="resp-icon">🤝</div>
+              <div class="resp-text"><strong>Wholesale Brand Relations</strong> — Building and sustaining wholesale partnerships with brands to expand product catalogues and improve sourcing margins.</div>
+            </div>
+            <div class="resp-card">
+              <div class="resp-icon">🔬</div>
+              <div class="resp-text"><strong>Market Research</strong> — Conducting comprehensive product, market and competitor research for data-driven purchasing decisions.</div>
+            </div>
+            <div class="resp-card">
+              <div class="resp-icon">📈</div>
+              <div class="resp-text"><strong>Profitability Analysis</strong> — Analysing pricing trends, sales velocity and margins to guide strategic purchasing and inventory levels.</div>
+            </div>
+            <div class="resp-card">
+              <div class="resp-icon">🔍</div>
+              <div class="resp-text"><strong>SEO and A+ Content</strong> — Creating keyword-optimised listings and A+ Content to boost organic ranking and conversion rates.</div>
+            </div>
+            <div class="resp-card">
+              <div class="resp-icon">📣</div>
+              <div class="resp-text"><strong>PPC and Product Launches</strong> — Managing advertising funnels and launch strategies to drive sustained sales growth and reduce ACoS.</div>
+            </div>
+            <div class="resp-card">
+              <div class="resp-icon">📦</div>
+              <div class="resp-text"><strong>Inventory Forecasting</strong> — Developing purchase orders, shipment plans and forecasting models to eliminate stockouts and overstock situations.</div>
+            </div>
+            <div class="resp-card">
+              <div class="resp-icon">💡</div>
+              <div class="resp-text"><strong>Strategic Consulting</strong> — Providing marketplace positioning advice to improve overall sales performance and marketplace health metrics.</div>
+            </div>
+          </div>
+
+          <div class="tools-section">
+            <div class="tools-label">Tools and Platforms Used</div>
+            <div class="tools-chips">
+              <span class="tool-chip primary">Amazon Seller Central</span>
+              <span class="tool-chip primary">Helium 10</span>
+              <span class="tool-chip primary">Keepa</span>
+              <span class="tool-chip primary">JungleScout</span>
+              <span class="tool-chip primary">SmartScout</span>
+              <span class="tool-chip primary">SellerBoard</span>
+              <span class="tool-chip primary">Seller Snap</span>
+              <span class="tool-chip primary">AsinZen</span>
+              <span class="tool-chip">Amazon Brand Registry</span>
+              <span class="tool-chip">Amazon PPC Console</span>
+              <span class="tool-chip">Buy Box Analyzer</span>
+              <span class="tool-chip">MS Office 365</span>
+              <span class="tool-chip">Google Workspace</span>
+              <span class="tool-chip">Slack</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROLE 2 -->
+        <div class="exp-card secondary reveal" data-watermark="SUPPORT">
+          <div class="exp-card-header">
+            <div>
+              <div class="exp-company-line">
+                <div class="exp-company-dot"></div>
+                <span class="exp-company">Cerberus Outsourcing · Software Company · Lahore</span>
+              </div>
+              <div class="exp-role">Customer Support Specialist</div>
+            </div>
+            <div class="exp-meta-right">
+              <span class="exp-badge-date">Jun 2025 · Sep 2025</span>
+              <span class="exp-badge-remote">Remote</span>
+            </div>
+          </div>
+
+          <div class="resp-grid">
+            <div class="resp-card">
+              <div class="resp-icon">🛍️</div>
+              <div class="resp-text"><strong>Shopify Store Operations</strong> — Managed daily order processing, fulfilment coordination and returns handling across multiple Shopify stores.</div>
+            </div>
+            <div class="resp-card">
+              <div class="resp-icon">🤖</div>
+              <div class="resp-text"><strong>Team Coordination</strong> — Collaborated closely with fulfilment and design teams to ensure a seamless customer experience at every touchpoint.</div>
+            </div>
+            <div class="resp-card">
+              <div class="resp-icon">📊</div>
+              <div class="resp-text"><strong>CRM and Email Marketing</strong> — Handled reporting, CRM support and email marketing campaigns to drive repeat purchases and customer retention.</div>
+            </div>
+          </div>
+
+          <div class="tools-section">
+            <div class="tools-label">Tools and Platforms Used</div>
+            <div class="tools-chips">
+              <span class="tool-chip soft">Shopify</span>
+              <span class="tool-chip soft">Zendesk</span>
+              <span class="tool-chip soft">Freshdesk</span>
+              <span class="tool-chip">Slack</span>
+              <span class="tool-chip">Google Workspace</span>
+              <span class="tool-chip">Email Marketing Tools</span>
+              <span class="tool-chip">CRM Software</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Skills</h2>
+        <div class="section-rule"></div>
+      </div>
+      <div class="skills-masonry">
+        <div class="skill-category reveal">
+          <div class="skill-cat-label">Amazon and E-Commerce</div>
+          <div class="skill-tags">
+            <span class="skill-tag hl">Amazon Seller Central</span>
+            <span class="skill-tag hl">Amazon FBA</span>
+            <span class="skill-tag hl">Amazon PPC</span>
+            <span class="skill-tag">Brand Registry</span>
+            <span class="skill-tag">Buy Box Optimisation</span>
+            <span class="skill-tag">Inventory Management</span>
+            <span class="skill-tag">A+ Content</span>
+            <span class="skill-tag">Repricing</span>
+            <span class="skill-tag">Wholesale Accounts</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-label">Research and Analytics</div>
+          <div class="skill-tags">
+            <span class="skill-tag hl">SEO and Keyword Optimisation</span>
+            <span class="skill-tag hl2">Keepa</span>
+            <span class="skill-tag hl2">Helium 10</span>
+            <span class="skill-tag hl2">JungleScout</span>
+            <span class="skill-tag hl2">SmartScout</span>
+            <span class="skill-tag hl2">SellerBoard</span>
+            <span class="skill-tag hl2">AsinZen</span>
+            <span class="skill-tag hl2">Seller Snap</span>
+            <span class="skill-tag">Competitor Analysis</span>
+            <span class="skill-tag">Market Research</span>
+            <span class="skill-tag">Pricing and Profitability</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-label">Platforms and Tools</div>
+          <div class="skill-tags">
+            <span class="skill-tag hl3">Shopify Store Management</span>
+            <span class="skill-tag">Zendesk</span>
+            <span class="skill-tag">Freshdesk</span>
+            <span class="skill-tag">Slack</span>
+            <span class="skill-tag">MS Office 365</span>
+            <span class="skill-tag">Google Workspace</span>
+            <span class="skill-tag">Visual Studio</span>
+            <span class="skill-tag">Android Studio</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">SQL Server Management Studio</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-label">Programming Languages</div>
+          <div class="skill-tags">
+            <span class="skill-tag">VB</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">C#</span>
+            <span class="skill-tag">SQL / MySQL</span>
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">.NET Framework</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-cat-label">Soft Skills</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Lead Generation</span>
+            <span class="skill-tag">Communication and Collaboration</span>
+            <span class="skill-tag">Adaptability</span>
+            <span class="skill-tag">Strategic Thinking</span>
+            <span class="skill-tag">Active Learning</span>
+            <span class="skill-tag">CRM and Email Marketing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Education</h2>
+        <div class="section-rule"></div>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card reveal" data-short="MS">
+          <div class="edu-year">2025 to Present</div>
+          <div class="edu-degree">MS in Computer Science (MSCS)</div>
+          <div class="edu-institution">Virtual University of Pakistan</div>
+          <div class="edu-detail">Specialisation: Software Engineering</div>
+        </div>
+        <div class="edu-card reveal" data-short="MIT">
+          <div class="edu-year">2022 to 2024</div>
+          <div class="edu-degree">Masters of Information Technology (MIT)</div>
+          <div class="edu-institution">Virtual University of Pakistan</div>
+          <div class="edu-detail">CGPA: 3.77 / 4.0</div>
+        </div>
+        <div class="edu-card reveal" data-short="BCS">
+          <div class="edu-year">2019 to 2021</div>
+          <div class="edu-degree">Bachelor of Computer Science (BCS)</div>
+          <div class="edu-institution">Queen Mary College, Lahore</div>
+          <div class="edu-detail">Computer, Mathematics and Statistics</div>
+        </div>
+        <div class="edu-card reveal" data-short="CC">
+          <div class="edu-year">2024</div>
+          <div class="edu-degree">CCNAv7: Introduction to Networks</div>
+          <div class="edu-institution">Cisco Networking Academy</div>
+          <div class="edu-detail">Certification Course</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-num">05</span>
+        <h2 class="section-title">Achievements</h2>
+        <div class="section-rule"></div>
+      </div>
+      <div class="ach-list">
+        <div class="ach-item reveal">
+          <div class="ach-icon-wrap">💻</div>
+          <h4>Food Donation System · Individual Coding Project</h4>
+          <p>Developed a desktop application (FDS) using C# and the .NET Framework as a final semester project, demonstrating full-stack development skills in application architecture and database management.</p>
+        </div>
+        <div class="ach-item reveal">
+          <div class="ach-icon-wrap">🏅</div>
+          <h4>CISCO Badge · Introduction to Networks</h4>
+          <p>Awarded the official CISCO badge upon successful completion of the CCNAv7 Introduction to Networks course through Cisco Networking Academy.</p>
+        </div>
+        <div class="ach-item reveal">
+          <div class="ach-icon-wrap">📜</div>
+          <h4>English Language Proficiency Certificate</h4>
+          <p>Awarded by Virtual University of Pakistan in recognition of demonstrated proficiency in professional and academic English communication.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-num">06</span>
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="section-rule"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-block reveal">
+          <div class="contact-block-icon">📞</div>
+          <div class="contact-block-label">Phone</div>
+          <div class="contact-block-val"><a href="tel:+923264408967">+92 326 4408967</a></div>
+        </div>
+        <div class="contact-block reveal">
+          <div class="contact-block-icon">✉️</div>
+          <div class="contact-block-label">Email</div>
+          <div class="contact-block-val"><a href="mailto:aneesawaqar02@gmail.com">aneesawaqar02@gmail.com</a></div>
+        </div>
+        <div class="contact-block reveal">
+          <div class="contact-block-icon">🔗</div>
+          <div class="contact-block-label">LinkedIn</div>
+          <div class="contact-block-val"><a href="https://linkedin.com/in/aneesa-waqar-74924234b" target="_blank" rel="noopener">linkedin.com/in/aneesa-waqar-74924234b</a></div>
+        </div>
+        <div class="contact-block reveal">
+          <div class="contact-block-icon">📍</div>
+          <div class="contact-block-label">Address</div>
+          <div class="contact-block-val">Shad Bagh Lahore, Pakistan</div>
+        </div>
+        <div class="contact-block reveal">
+          <div class="contact-block-icon">🌐</div>
+          <div class="contact-block-label">Availability</div>
+          <div class="contact-block-val">Open to Remote Work<br>Freelance and Full-Time</div>
+        </div>
+        <div class="contact-block reveal">
+          <div class="contact-block-icon">⏰</div>
+          <div class="contact-block-label">Response Time</div>
+          <div class="contact-block-val">Within 24 Hours<br>(PKT · UTC+5)</div>
+        </div>
+      </div>
+      <div class="footer-bar">
+        <div class="footer-name">Aneesa Waqar</div>
+        <div class="footer-mono">Amazon Analyst · E-Commerce Strategist · CS Professional</div>
+        <div class="footer-mono">© 2025 All Rights Reserved</div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // ── Crosshair cursor ──
+    const dot  = document.getElementById('cur-dot');
+    const cross = document.getElementById('cur-cross');
+    const ring  = document.getElementById('cur-ring');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+
+    document.addEventListener('mousemove', e => {
+      mx = e.clientX; my = e.clientY;
+      dot.style.left   = mx + 'px'; dot.style.top   = my + 'px';
+      cross.style.left = mx + 'px'; cross.style.top = my + 'px';
+    });
+
+    (function animRing() {
+      rx += (mx - rx) * 0.1;
+      ry += (my - ry) * 0.1;
+      ring.style.left = rx + 'px';
+      ring.style.top  = ry + 'px';
+      requestAnimationFrame(animRing);
+    })();
+
+    document.querySelectorAll('a, button, .resp-card, .stat-cell, .ach-item').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        dot.style.width = '14px'; dot.style.height = '14px';
+        ring.style.width = '54px'; ring.style.height = '54px';
+      });
+      el.addEventListener('mouseleave', () => {
+        dot.style.width = '6px'; dot.style.height = '6px';
+        ring.style.width = '38px'; ring.style.height = '38px';
+      });
+    });
+
+    // ── Scroll reveal ──
+    const reveals = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), 70 * (i % 5));
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.07 });
+    reveals.forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
